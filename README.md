@@ -1,14 +1,34 @@
-# Kodluyoruz
+# Kodluyoruz Ilk Repo
 
-Bu repo, Kodluyoruz Front-End egitimi kapsaminda olusturdugum ilk calismadir.
-Temel Git ve Markdown kullanimi pratigi yaparak proje dokumantasyonu hazirlamayi hedefler.
+Bu repo Kodluyoruz Front-End egitimi kapsaminda olusturulmustur.
+Icerisinde React ve Framer Motion kullanilarak hazirlanmis bir portfoy arayuzu bulunur.
 
-## Icerik
+## Installation
 
-- README dosyasi ile proje tanitimi
-- Basit bir HTML giris sayfasi
-- Markdown ile listeleme ve gorsel kullanimi
+Projeyi klonlayin:
+
+```bash
+git clone https://github.com/SamedBilginAlternet/kodluyoruzilkrepo.git
+```
+
+## Usage
+
+Proje klasorune girip bagimliliklari kurun ve uygulamayi baslatin:
+
+```bash
+cd kodluyoruzilkrepo
+npm install
+npm run dev
+```
 
 ## Proje Gorseli
 
-![Proje Gorseli](https://raw.githubusercontent.com/Kodluyoruz/proje-taslagi/master/assets/logo.png)
+![Proje Gorseli](https://via.placeholder.com/1200x630.png?text=Proje+Gorseli+Buraya+Gelecek)
+
+## Contributing
+
+Pull request'ler kabul edilir. Buyuk degisiklikler icin once bir issue acarak degistirmek istediginiz konuyu tartisabilirsiniz.
+
+## License
+
+[MIT](LICENSE)
